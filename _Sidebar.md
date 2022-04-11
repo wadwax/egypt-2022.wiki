@@ -10,6 +10,6 @@
 - ### [Nile Cruising](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor)
 
 # [Locations](https://github.com/wadwax/egypt-2022/wiki/locations)
-- ### [Cairo International Airport](https://github.com/wadwax/egypt-2022/wiki/locations#cairo-international-airport-)
-- ### [Marriott Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
-- ### [Golf course](https://github.com/wadwax/egypt-2022/wiki/locations#cairo-international-airport-)
+- ### [Cairo](https://github.com/wadwax/egypt-2022/wiki/Locations#cairo)
+- ### [Luxor](https://github.com/wadwax/egypt-2022/wiki/Locations#luxor)
+- ### [Aswan](https://github.com/wadwax/egypt-2022/wiki/Locations#aswan)
