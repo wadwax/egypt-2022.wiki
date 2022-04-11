@@ -1,4 +1,4 @@
-# Nile Cruise Aswan - Luxor
+# Nile Cruising
 
 ### Website
 [egyptunitedtours.com](https://egyptunitedtours.com/tour-package/3-nights-nile-cruise-aswan-to-luxor/)
@@ -14,4 +14,13 @@ $580 (¥72,102)
 - Tour Ends: Luxor
 - Cities to Visit: Aswan, Luxor
 
+# Sleeping Train
+
+### Booking
+[wataniasleepingtrains.com](https://wataniasleepingtrains.com/AboutUs)
+
+### Schedule
+No.87
+20:30 Luxor
+06:05 Cairo
 
