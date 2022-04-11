@@ -9,5 +9,9 @@
 
 Pyramids Road, 6 Aswan - Giza, Al Haram, Giza Governorate 12556, Egypt [🗺️](https://goo.gl/maps/Wx82rdfXuRXNKNAm8)
 
+### Marriott Mena House Golf Course [🌐](https://www.marriott.com/en-us/hotels/caimn-marriott-mena-house-cairo/overview/)
+
+Mina, Nazlet El-Semman, Al Haram, Giza Governorate, Egypt [🗺️](https://goo.gl/maps/oV5e2jbQCfEraz617)
+
 # Luxor
 ### 
