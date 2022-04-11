@@ -1,8 +1,6 @@
-![egypt map](https://github.com/wadwax/egypt-2022/blob/main/egypt-map.png)
+[Map](https://www.google.com/maps/d/u/0/edit?mid=1TO9EzLM9Cm7X7i0EotaWPpq8BqQMB4pz&usp=sharing)
 
-<div>
-<iframe src="https://www.google.com/maps/d/u/0/embed?mid=1TO9EzLM9Cm7X7i0EotaWPpq8BqQMB4pz&ehbc=2E312F" width="640" height="480"></iframe>
-</div>
+![egypt map](https://egypttourspecialist.com/upload/nile-cruises-map_1.jpg)
 
 # Cairo
 ## Cairo International Airport [🌐](https://www.cairo-airport.com/)
