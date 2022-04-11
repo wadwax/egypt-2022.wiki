@@ -6,7 +6,7 @@ Travel plan for Egypt 2022
 
 ### 5/2 Saman/Eman Wedding
 
-### 5/3 Luxor - Cairo
+### 5/3 [Sleeper train Luxor - Cairo]()
 
 ### 5/4 - 5/5 [Chill]()
 
