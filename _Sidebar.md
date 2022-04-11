@@ -8,6 +8,10 @@
 
 # [Activities](https://github.com/wadwax/egypt-2022/wiki/activities)
 - ### [Nile Cruising](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor)
+- ### [Sleeping Train](https://github.com/wadwax/egypt-2022/wiki/activities#sleeping-train)
+- ### [Desert Camping](https://github.com/wadwax/egypt-2022/wiki/activities#overnight-white-desert-safari-camping)
+- ### [Luxor Tour](https://github.com/wadwax/egypt-2022/wiki/activities#luxor-full-day-tour)
+- ### [Extra Activities](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities)
 
 # [Locations](https://github.com/wadwax/egypt-2022/wiki/locations)
 - ### [Cairo](https://github.com/wadwax/egypt-2022/wiki/Locations#cairo)
