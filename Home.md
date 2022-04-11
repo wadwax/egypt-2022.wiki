@@ -2,7 +2,7 @@ Travel plan for Egypt 2022
 
 ### 4/29 [Narita - Cairo](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo)
 
-### 4/29 - 5/1 [Nile Cruise Aswan - Luxor](https://egyptunitedtours.com/tour-package/3-nights-nile-cruise-aswan-to-luxor/)
+### 4/29 - 5/1 [Nile Cruise Aswan - Luxor](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor)
 
 ### 5/2 Saman/Eman Wedding
 
