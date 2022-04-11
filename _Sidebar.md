@@ -3,4 +3,6 @@
 ### [Returning flight](https://github.com/wadwax/egypt-2022/wiki/Flights#510-511-cairo---tokyo)
 
 # [Hotels](https://github.com/wadwax/egypt-2022/wiki/hotels)
+### [Marriott Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
+
 # [Activities](https://github.com/wadwax/egypt-2022/wiki/activities)
