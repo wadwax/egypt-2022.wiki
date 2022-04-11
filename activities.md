@@ -58,3 +58,8 @@ Cairo - Bahariya Oasis - White Desert
   - Valley of the Kings / Temple of Queen Hatshepsut / Colossi of Memnon
 - Eastbank
   - Karnak Temple / Temple of Luxor
+
+# Extra Activities
+
+- [Golf](https://www.1golf.eu/en/club/mena-house-golf-course/)
+  - need to check if it's open
