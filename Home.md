@@ -12,8 +12,6 @@ Travel plan for Egypt 2022
 
 ### 5/6 - 5/7 [camp]()
 
-### 5/5 [Golf]()
-
 ### 5/8 [Chill]()
 
 ### 5/9 [Chill]()
