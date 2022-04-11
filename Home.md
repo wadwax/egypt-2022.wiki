@@ -6,7 +6,7 @@ Travel plan for Egypt 2022
 
 ### 5/2 Saman/Eman Wedding
 
-### 5/3 [Sleeper train Luxor - Cairo](https://github.com/wadwax/egypt-2022/wiki/activities#sleeping-train)
+### 5/3 [Sleeping train Luxor - Cairo](https://github.com/wadwax/egypt-2022/wiki/activities#sleeping-train)
 
 ### 5/4 - 5/5 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities)
 
