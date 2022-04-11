@@ -19,6 +19,9 @@ $580 (¥72,102)
 ### Booking
 [wataniasleepingtrains.com](https://wataniasleepingtrains.com/AboutUs)
 
+### Price per person
+$126 (¥15,664)
+
 ### Schedule
 No.87
 20:30 Luxor
