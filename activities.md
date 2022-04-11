@@ -10,8 +10,8 @@
 $580 (¥72,102)
 
 ### Trip Summary
-Tour Starts: Cairo (transfer to Aswan by flight)
-Tour Ends: Luxor
-Cities to Visit: Aswan, Luxor
+- Tour Starts: Cairo (transfer to Aswan by flight)
+- Tour Ends: Luxor
+- Cities to Visit: Aswan, Luxor
 
 
