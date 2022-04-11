@@ -1,3 +1,5 @@
+![egypt map](https://github.com/wadwax/egypt-2022/blob/main/egypt-map.png)
+
 # Cairo
 ## Cairo International Airport [🌐](https://www.cairo-airport.com/)
 
