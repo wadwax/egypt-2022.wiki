@@ -42,3 +42,19 @@ Cairo - Bahariya Oasis - White Desert
 ### Summary
 - Free cancellation 24 hours in advance
 - Hotel pickup and drop-off in Cairo
+
+# Luxor full-day tour
+
+### Website
+[viator.com](https://www.viator.com/tours/Luxor/Luxor-Private-Full-Day-Tour-Discover-the-East-and-West-Bank-of-the-Nile/d826-15974P18)
+
+### Price per person
+¥10,802
+
+### Summary
+- pick up from Nile tour
+- private vehicle
+- Westbank
+  - Valley of the Kings / Temple of Queen Hatshepsut / Colossi of Memnon
+- Eastbank
+  - Karnak Temple / Temple of Luxor
