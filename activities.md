@@ -61,5 +61,12 @@ Cairo - Bahariya Oasis - White Desert
 
 # Extra Activities
 
+### Cairo
 - [Golf](https://www.1golf.eu/en/club/mena-house-golf-course/)
   - need to check if it's open
+- [Marriott Nile Cruise Dinner](https://activities.marriott.com/things-to-do/V28Hi377LZE1pgE-nile-cruise-dinner-at-the-nile)
+  - Belly dancing
+
+### Luxor
+- [Hot air balloon](https://www.tripadvisor.com/AttractionProductReview-g294201-d17306008-Enjoy_The_hot_Air_Balloon_Kings_Valley_Sailing_Felucca_Camel_Ride_in_Luxor-Cairo_C.html)
+
