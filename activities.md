@@ -27,3 +27,18 @@ $126 (¥15,664)
 - 20:30 Luxor
 - 06:05 Cairo
 
+# Overnight White Desert Safari Camping
+
+### Website
+[trripadvisor.com](https://www.tripadvisor.com/AttractionProductReview-g294201-d13832676-Overnight_White_Desert_Safari_Camping-Cairo_Cairo_Governorate.html)
+
+### Price per person
+$156 (¥19,392)
+
+### Itinerary
+
+Cairo - Bahariya Oasis - White Desert
+
+### Summary
+- Free cancellation 24 hours in advance
+- Hotel pickup and drop-off in Cairo
