@@ -7,6 +7,7 @@
 - ### [Marriott Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
 
 # [Activities](https://github.com/wadwax/egypt-2022/wiki/activities)
+- ### [Nile Cruise](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor)
 
 # [Locations](https://github.com/wadwax/egypt-2022/wiki/locations)
 - ### [Marriott Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
