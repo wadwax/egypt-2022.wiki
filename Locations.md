@@ -15,5 +15,14 @@
 
 [Mina, Nazlet El-Semman, Al Haram, Giza Governorate, Egypt](https://goo.gl/maps/oV5e2jbQCfEraz617)
 
+![cairo-map](https://images.memphistours.com/large/593cf1af709c531afc9b047b7037c284.jpg)
+
 # Luxor
 ##
+
+
+![luxor-map](https://images.memphistours.com/large/29ec1495cdeabb181791eb85acfdabfb.jpg)
+
+# Aswan
+
+![aswan-map](https://images.memphistours.com/large/8c3a414c595011943f3f67a037fd2279.jpg)
