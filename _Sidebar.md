@@ -6,3 +6,5 @@
 ### [Marriott Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
 
 # [Activities](https://github.com/wadwax/egypt-2022/wiki/activities)
+
+# [Locations](https://github.com/wadwax/egypt-2022/wiki/locations)
