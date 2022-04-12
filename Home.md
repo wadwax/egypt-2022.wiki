@@ -1,5 +1,7 @@
 Travel plan for Egypt 2022
 
+🧓🏿👰🏽 Saman/Eman
+
 | Date | Location | Activity | Hotel |
 | ---- | -------- | -------- | ----- |
 | 4/29 | [🛫 Narita - Cairo](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo) | [⛴ Nile Cruise from Aswan](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor) | ⛴ |
