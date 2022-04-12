@@ -4,7 +4,7 @@
 - ### [Returning flight](https://github.com/wadwax/egypt-2022/wiki/Flights#510-511-cairo---tokyo)
 
 # [Hotels](https://github.com/wadwax/egypt-2022/wiki/hotels)
-- ### [Marriott Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
+- ### [Marriott Mena House Cairo](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)
 - ### [Jolie Ville Hotel Luxor](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor)
 
 # [Activities](https://github.com/wadwax/egypt-2022/wiki/activities)
