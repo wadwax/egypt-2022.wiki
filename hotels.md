@@ -10,3 +10,6 @@
 
 [شارع، Gazirat Al Awameyah, Luxor, Luxor Governorate, Egypt](https://g.page/JolieVille?share)
 
+- Check-in 5/1 15:00
+- Check-out 5/3 10:00
+
