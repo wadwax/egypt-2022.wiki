@@ -18,8 +18,10 @@
 ![cairo-map](https://images.memphistours.com/large/593cf1af709c531afc9b047b7037c284.jpg)
 
 # Luxor
-##
 
+## Jolie Ville Hotel [🌐](https://www.expedia.co.jp/trips/72284739369649)
+
+[شارع، Gazirat Al Awameyah, Luxor, Luxor Governorate, Egypt](https://g.page/JolieVille?share)
 
 ![luxor-map](https://images.memphistours.com/large/29ec1495cdeabb181791eb85acfdabfb.jpg)
 
