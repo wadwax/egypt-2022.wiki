@@ -6,4 +6,7 @@
 
 # Luxor
 
-[Booking.com](https://www.booking.com/city/eg/luxor.html)
+## Jolie Ville Hotel [🌐](https://www.expedia.co.jp/trips/72284739369649)
+
+[شارع، Gazirat Al Awameyah, Luxor, Luxor Governorate, Egypt](https://g.page/JolieVille?share)
+
