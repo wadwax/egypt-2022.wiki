@@ -14,4 +14,4 @@ Travel plan for Egypt 2022
 | 5/6  | 🚗 Desert - Cairo | 🏜️ [Desert Camping](https://github.com/wadwax/egypt-2022/wiki/activities#overnight-white-desert-safari-camping) | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-) |
 | 5/7  | Cairo | PCR | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-) |
 | 5/8  | Cairo | 🛒 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-) |
-| 5/9  | 🛬 Cairo - Narita](https://github.com/wadwax/egypt-2022/wiki/Flights#510-511-cairo---tokyo) | 🛒 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | |
+| 5/9  | [🛬 Cairo - Narita](https://github.com/wadwax/egypt-2022/wiki/Flights#510-511-cairo---tokyo) | 🛒 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | |
