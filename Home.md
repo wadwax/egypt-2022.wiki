@@ -4,7 +4,7 @@ Travel plan for Egypt 2022
 
 | Date | Location | Activity | Hotel |
 | ---- | -------- | -------- | ----- |
-| 4/29 | [🛫 Narita - Cairo](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo) | [⛴ Nile Cruise from Aswan](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor) | ⛴ |
+| 4/29 | [🛫 Narita - Cairo](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo) <br/> 🛫 Cairo - Aswan | [⛴ Nile Cruise](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor) | ⛴ |
 | 4/30 | ⛴  Aswan - Luxor | [⛴  Nile Cruise](https://github.com/wadwax/egypt-2022/wiki/activities#nile-cruise-aswan---luxor) | ⛴ |
 | 5/1  | Luxor | 🧓🏿👰🏽 [Luxor Tour](https://github.com/wadwax/egypt-2022/wiki/activities#luxor-full-day-tour) | [Jolie Ville](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor) |
 | 5/2  | Luxor | 🧓🏿👰🏽 Wedding | [Jolie Ville](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor) |
