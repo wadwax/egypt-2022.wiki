@@ -20,8 +20,6 @@ Travel plan for Egypt 2022
 | Date | Location | Activity | Hotel |
 | ---- | -------- | -------- | ----- |
 | 4/29 | [🛫 Narita - Cairo](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo) |  |  |
-
-
 | 4/30 | 🚗 Cairo - Desert | 🏜️ [Desert Camping](https://github.com/wadwax/egypt-2022/wiki/activities#overnight-white-desert-safari-camping) | ⛺️ |
 | 5/1  | 🚗 Desert - Cairo <br /> 🛩 Cairo - Luxor | 🏜️ [Desert Camping](https://github.com/wadwax/egypt-2022/wiki/activities#overnight-white-desert-safari-camping) | [Jolie Ville](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor) |
 | 5/2  | Luxor | 🧓🏿👰🏽 Wedding | [Jolie Ville](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor) |
