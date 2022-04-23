@@ -2,6 +2,8 @@
 
 ## Steigenberger Hotel El Tahrir [🌐](https://www.expedia.co.jp/trips/72291328883013)
 
+[2, Kasr Al Nile Street, Downtown, Cairo, Cairo Governorate Egypt](https://www.google.com/maps/dir/?api=1&destination=Steigenberger+Hotel+El+Tahrir%2C+2%2C+Kasr+Al+Nile+Street%2C+Downtown%2C+Cairo%2C+Cairo+Governorate+Egypt)
+
 - Check-in 4/29 15:00-5:30
 - Check-out 4/30 12:00
 
@@ -9,8 +11,8 @@
 
 [Pyramids Road, 6 Aswan - Giza, Al Haram, Giza Governorate 12556, Egypt](https://goo.gl/maps/Wx82rdfXuRXNKNAm8)
 
-- Check-in 5/7 14:30-
-- Check-out 5/9 12:00
+- Check-in 5/4 14:30-
+- Check-out 5/5 12:00
 
 # Luxor
 
