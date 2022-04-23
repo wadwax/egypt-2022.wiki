@@ -15,14 +15,14 @@
     - Terminal 3
 
 # 4/30 Cairo -> Luxor
-  - [Itinerary](https://www.expedia.com/trips/egti-L4A-CBD-3282)
-  - Egyptair 272
-  - 6:00AM Cairo International Airport
+  - [Itinerary](https://www.expedia.co.jp/trips/egti-L4A-CBD-3282)
+  - Egyptair 276
+  - 9:05AM Cairo International Airport
     - Terminal 3
-  - 7:00AM Luxor International Airport
+  - 10:05AM Luxor International Airport
 
 # 5/3 Luxor -> Cairo
-  - [Itinerary](https://www.expedia.com/trips/egti-L4A-CBD-3282)
+  - [Itinerary](https://www.expedia.co.jp/trips/egti-L4A-CBD-3282)
   - Egyptair 67
   - 2:00PM Luxor International Airport
   - 3:10PM Cairo International Airport
