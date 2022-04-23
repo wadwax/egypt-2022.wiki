@@ -4,7 +4,6 @@
 - ### [4/30](https://github.com/wadwax/egypt-2022/wiki/Itinerary#430)
 - ### [5/3](https://github.com/wadwax/egypt-2022/wiki/Itinerary#53)
 - ### [5/9](https://github.com/wadwax/egypt-2022/wiki/Itinerary#59)
-- ### [5/10](https://github.com/wadwax/egypt-2022/wiki/Itinerary#510)
 
 # [Flights](https://github.com/wadwax/egypt-2022/wiki/flights)
 - ### [Departing flight](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo)
