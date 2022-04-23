@@ -2,11 +2,7 @@
 # [Itinerary](https://github.com/wadwax/egypt-2022/wiki/Itinerary)
 - ### [4/29](https://github.com/wadwax/egypt-2022/wiki/Itinerary#429)
 - ### [4/30](https://github.com/wadwax/egypt-2022/wiki/Itinerary#430)
-- ### [5/1](https://github.com/wadwax/egypt-2022/wiki/Itinerary#51)
-- ### [5/2](https://github.com/wadwax/egypt-2022/wiki/Itinerary#52)
 - ### [5/3](https://github.com/wadwax/egypt-2022/wiki/Itinerary#53)
-- ### [5/4](https://github.com/wadwax/egypt-2022/wiki/Itinerary#54)
-- ### [5/5](https://github.com/wadwax/egypt-2022/wiki/Itinerary#55)
 - ### [5/9](https://github.com/wadwax/egypt-2022/wiki/Itinerary#59)
 - ### [5/10](https://github.com/wadwax/egypt-2022/wiki/Itinerary#510)
 
