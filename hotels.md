@@ -1,6 +1,6 @@
 # Cairo 
 
-## Steigenberger Hotel El Tahrir [🌐](https://www.expedia.co.jp/trips/72291328883013)
+## Steigenberger Hotel El Tahrir [🌐](https://www.expedia.co.jp/trips/egti-YCB-D03-11FE)
 
 [2, Kasr Al Nile Street, Downtown, Cairo, Cairo Governorate Egypt](https://www.google.com/maps/dir/?api=1&destination=Steigenberger+Hotel+El+Tahrir%2C+2%2C+Kasr+Al+Nile+Street%2C+Downtown%2C+Cairo%2C+Cairo+Governorate+Egypt)
 
@@ -16,7 +16,7 @@
 
 # Luxor
 
-## Jolie Ville Hotel [🌐](https://www.expedia.co.jp/trips/72284739369649)
+## Jolie Ville Hotel [🌐](https://www.expedia.co.jp/trips/egti-I71-E06-7728)
 
 [شارع، Gazirat Al Awameyah, Luxor, Luxor Governorate, Egypt](https://g.page/JolieVille?share)
 
