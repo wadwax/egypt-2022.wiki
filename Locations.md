@@ -19,6 +19,10 @@
 
 # Luxor
 
+## Luxor International Airport
+
+[MMFX+VX9, Luxor Governorate 85955, Egypt](https://goo.gl/maps/dvWYWpMrRZRNJfVi9)
+
 ## Jolie Ville Hotel [🌐](https://www.expedia.co.jp/trips/72284739369649)
 
 [شارع، Gazirat Al Awameyah, Luxor, Luxor Governorate, Egypt](https://g.page/JolieVille?share)
