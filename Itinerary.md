@@ -1,6 +1,6 @@
 # 4/29
 
-- 01:20AM [Flight ET452](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo) Arrival at Cairo International Airport
+- 01:20AM [Flight ET452](https://github.com/wadwax/egypt-2022/wiki/Flights#427-429-tokyo---cairo) Arrival at [Cairo International Airport](https://github.com/wadwax/egypt-2022/wiki/Locations#cairo-international-airport-)
 - 05:00AM Camp start
 
 # 4/30
