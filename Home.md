@@ -9,9 +9,9 @@ Travel plan for Egypt 2022
 | 5/1  | Luxor | 🧓🏿👰🏽　Hot air balloon(needs booking), [Luxor Tour](https://github.com/wadwax/egypt-2022/wiki/activities#luxor-full-day-tour) | [Jolie Ville](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor) |
 | 5/2  | Luxor | 🧓🏿👰🏽 Wedding | [Jolie Ville](https://github.com/wadwax/egypt-2022/wiki/hotels#luxor) |
 | 5/3  | 🛩 Luxor - Cairo | 🧓🏿👰🏽 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)(needs booking) |
-| 5/4  | Cairo | 🧓🏿👰🏽 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)(needs booking) |
-| 5/5 | Cairo | 🏜️ [Desert Camping](https://github.com/wadwax/egypt-2022/wiki/activities#overnight-white-desert-safari-camping)? | ⛺️? |
-| 5/6  | Cairo | 🏜️ [Desert Camping](https://github.com/wadwax/egypt-2022/wiki/activities#overnight-white-desert-safari-camping)? | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)? |
-| 5/7  | | | ? |
-| 5/8  | | | ? |
-| 5/9  | [🛬 Cairo - Narita](https://github.com/wadwax/egypt-2022/wiki/Flights#510-511-cairo---tokyo) | 🛒 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | |
+| 5/4  | Cairo | 🧓🏿👰🏽 pyramids, museum? | [Mena House](https://github.com/wadwax/egypt-2022/wiki/hotels#marriott-mena-house-)(needs booking) |
+| 5/5 | | | |
+| 5/6 | | | |
+| 5/7 | | | |
+| 5/8 | | | |
+| 5/9 | [🛬 Cairo - Narita](https://github.com/wadwax/egypt-2022/wiki/Flights#510-511-cairo---tokyo) | 🛒 [Chill](https://github.com/wadwax/egypt-2022/wiki/activities#extra-activities) | |
